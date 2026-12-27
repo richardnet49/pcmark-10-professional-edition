@@ -63,3 +63,4 @@ Fix your test conditions once and write them down. Same Windows build, same driv
 PCMark and PCMark 10 are trademarks of UL Solutions. Windows is a trademark of Microsoft Corporation. Scores depend on the hardware, driver stack, and Windows build they are collected on, so compare like with like.
 
 <!-- m:987f96ddb0 -->
+
